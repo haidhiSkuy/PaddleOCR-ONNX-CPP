@@ -1,0 +1,4 @@
+{
+        "name": "onnx cpp",
+        "build": { "dockerfile": "Dockerfile" }
+}
